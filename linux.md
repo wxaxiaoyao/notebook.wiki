@@ -11,4 +11,5 @@ ulimit -c filesize[unlimited]  # 开启core
 
 
 ## 资源地址
+- [debian官方网站](http://www.debian.org/)
 - [debian镜像地址](http://cdimage.debian.org/debian-cd/)
