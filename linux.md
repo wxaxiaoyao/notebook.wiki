@@ -9,6 +9,12 @@ ulimit -c filesize[unlimited]  # 开启core
 - [http://www.cnblogs.com/hazir/p/linxu_core_dump.html](http://www.cnblogs.com/hazir/p/linxu_core_dump.html)
 
 
+## 软件包源
+### debian
+deb http://security.debian.org/ jessie/updates main contrib
+deb-src http://security.debian.org/ jessie/updates main contrib
+
+###
 
 ## 资源地址
 - [debian官方网站](http://www.debian.org/)
