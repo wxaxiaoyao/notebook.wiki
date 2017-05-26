@@ -1,4 +1,4 @@
-### core dump
+## core dump
 
 ```
 ulimit -c   # 查看是否开启core 0 -- 未开启
