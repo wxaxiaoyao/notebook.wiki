@@ -11,8 +11,32 @@ ulimit -c filesize[unlimited]  # 开启core
 
 ## 软件包源
 ### debian
-deb http://security.debian.org/ jessie/updates main contrib
-deb-src http://security.debian.org/ jessie/updates main contrib
+deb http://security.debian.org/ jessie/updates main contrib  
+deb-src http://security.debian.org/ jessie/updates main contrib  
+
+### ubuntu16.04源
+deb http://mirrors.aliyun.com/ubuntu/ xenial main restricted universe multiverse  
+deb http://mirrors.aliyun.com/ubuntu/ xenial-security main restricted universe multiverse  
+deb http://mirrors.aliyun.com/ubuntu/ xenial-updates main restricted universe multiverse  
+deb http://mirrors.aliyun.com/ubuntu/ xenial-proposed main restricted universe multiverse  
+deb http://mirrors.aliyun.com/ubuntu/ xenial-backports main restricted universe multiverse  
+deb-src http://mirrors.aliyun.com/ubuntu/ xenial main restricted universe multiverse  
+deb-src http://mirrors.aliyun.com/ubuntu/ xenial-security main restricted universe multiverse  
+deb-src http://mirrors.aliyun.com/ubuntu/ xenial-updates main restricted universe multiverse  
+deb-src http://mirrors.aliyun.com/ubuntu/ xenial-proposed main restricted universe multiverse  
+deb-src http://mirrors.aliyun.com/ubuntu/ xenial-backports main restricted universe multiverse  
+
+### ubuntu14.04源
+deb http://mirrors.aliyun.com/ubuntu/ trusty main restricted universe multiverse  
+deb http://mirrors.aliyun.com/ubuntu/ trusty-security main restricted universe multiverse  
+deb http://mirrors.aliyun.com/ubuntu/ trusty-updates main restricted universe multiverse  
+deb http://mirrors.aliyun.com/ubuntu/ trusty-proposed main restricted universe multiverse  
+deb http://mirrors.aliyun.com/ubuntu/ trusty-backports main restricted universe multiverse  
+deb-src http://mirrors.aliyun.com/ubuntu/ trusty main restricted universe multiverse  
+deb-src http://mirrors.aliyun.com/ubuntu/ trusty-security main restricted universe multiverse  
+deb-src http://mirrors.aliyun.com/ubuntu/ trusty-updates main restricted universe multiverse  
+deb-src http://mirrors.aliyun.com/ubuntu/ trusty-proposed main restricted universe multiverse  
+deb-src http://mirrors.aliyun.com/ubuntu/ trusty-backports main restricted universe multiverse  
 
 ###
 
