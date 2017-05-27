@@ -43,3 +43,8 @@ deb-src http://mirrors.aliyun.com/ubuntu/ trusty-backports main restricted unive
 ## 资源地址
 - [debian官方网站](http://www.debian.org/)
 - [debian镜像地址](http://cdimage.debian.org/debian-cd/)
+
+## 常见问题
+1. Could not find CURL (missing: CURL_LIBRARY CURL_INCLUDE_DIR)
+> apt-cache search curl # 查找curl库  
+> apt-get install libcurl4-openssl-dev  # 安装curl库
