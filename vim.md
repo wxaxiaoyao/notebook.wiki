@@ -1,6 +1,4 @@
-## vim
-
-### vundle管理插件
+## vundle管理插件
 >地址 https://github.com/VundleVim/Vundle.vim
 
 安装步骤:  
