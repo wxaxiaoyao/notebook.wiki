@@ -11,6 +11,26 @@ set rtp+=~/.vim/bundle/Vundle.vim/
 call vundle#rc()
 " let Vundle manage Vundle required! 
 Bundle 'VundleVim/Vundle.vim'
+" Plugin List
+" Plugin 'ctrlp.vim'
+" All of your Plugins must be added before the following line
+filetype plugin indent on    " reqiored
+" }
+```
+
+3 vim中执行:PluginInstall或者命令行中执行：vim +PluginInstall +qall
+
+
+
+#  vim常用配置
+> 文件位置~/.vimrc
+```
+set nocompatible               " be iMproved
+filetype off                   " required!
+set rtp+=~/.vim/bundle/Vundle.vim/
+call vundle#rc()
+" let Vundle manage Vundle required! 
+Bundle 'VundleVim/Vundle.vim'
 "Plugin
 " Plugin 'nsf/gocode', {'rtp': 'vim/'}
 " Plugin 'fatih/vim-go'
@@ -68,7 +88,4 @@ map <leader>ps :NERDTree<cr>
 "}
 
 set completeopt=longest,menu,preview
-
 ```
-
-3 vim中执行:PluginInstall或者命令行中执行：vim +PluginInstall +qall
