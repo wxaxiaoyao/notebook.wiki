@@ -1,6 +1,6 @@
 ## 常用命令
 ```
-
+docker commit -m="message" -a="author" container_id image:tagname # 更新镜像
 ```
 
 ### 参考
