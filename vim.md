@@ -20,9 +20,14 @@ filetype plugin indent on    " reqiored
 
 3 vim中执行:PluginInstall或者命令行中执行：vim +PluginInstall +qall
 
+>常用插件:  
+>Plugin 'AutoComplPop' # 自动补全
+>Plugin 'ctrlp.vim'    # 文件搜索  
+>Plugin 'The-NERD-tree' # 目录树  
+>Plugin 'Auto-Pairs'    # 括号匹配  
+>Plugin 'https://github.com/Lokaltog/vim-powerline.git' # 状态栏  
 
-
-#  vim常用配置
+##  vim常用配置
 > 文件位置~/.vimrc
 ```
 set nocompatible               " be iMproved
