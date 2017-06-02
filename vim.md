@@ -26,7 +26,7 @@ filetype plugin indent on    " reqiored
 >Plugin 'The-NERD-tree' # 目录树  
 >Plugin 'Auto-Pairs'    # 括号匹配  
 >Plugin 'https://github.com/Lokaltog/vim-powerline.git' # 状态栏  
-
+>Plugin 'mattn/emmet-vim'  # html 插件
 ##  vim常用配置
 > 文件位置~/.vimrc
 ```
