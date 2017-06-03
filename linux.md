@@ -48,3 +48,7 @@ deb-src http://mirrors.aliyun.com/ubuntu/ trusty-backports main restricted unive
 1. Could not find CURL (missing: CURL_LIBRARY CURL_INCLUDE_DIR)
 > apt-cache search curl # 查找curl库  
 > apt-get install libcurl4-openssl-dev  # 安装curl库
+
+
+资源地址
+- [linux命令](http://man.linuxde.net)
