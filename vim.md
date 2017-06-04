@@ -44,7 +44,7 @@ Plugin 'buflist'
 Plugin 'EasyGrep'
 Plugin 'The-NERD-tree'
 Plugin 'https://github.com/Lokaltog/vim-powerline.git'
-Plugin 'Valloric/YouCompleteMe'
+Plugin 'AutoComplPop'
 Plugin 'ctrlp.vim'
 " All of your Plugins must be added before the following line
 filetype plugin indent on    " reqiored
