@@ -94,3 +94,6 @@ map <leader>ps :NERDTree<cr>
 
 set completeopt=longest,menu,preview
 ```
+
+## TODO
+- 字典补全
