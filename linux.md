@@ -49,6 +49,12 @@ deb-src http://mirrors.aliyun.com/ubuntu/ trusty-backports main restricted unive
 > apt-cache search curl # 查找curl库  
 > apt-get install libcurl4-openssl-dev  # 安装curl库
 
+2. ssh登录
+> vim /etc/ssh/sshd_config  
+> root登录: PermitRootLogin yes  
+> 密码登录: PasswordAuthentication yes  
+> service ssh restart  
+
 
 资源地址
 - [linux命令](http://man.linuxde.net)
