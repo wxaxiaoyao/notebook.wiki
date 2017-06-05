@@ -58,3 +58,4 @@ deb-src http://mirrors.aliyun.com/ubuntu/ trusty-backports main restricted unive
 
 资源地址
 - [linux命令](http://man.linuxde.net)
+- [linux运行级别](http://www.cnblogs.com/acSzz/p/5435194.html)
