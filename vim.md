@@ -27,6 +27,16 @@ filetype plugin indent on    " reqiored
 >Plugin 'Auto-Pairs'    # 括号匹配  
 >Plugin 'https://github.com/Lokaltog/vim-powerline.git' # 状态栏  
 >Plugin 'mattn/emmet-vim'  # html 插件
+>Plugin 'scrooloose/nerdcommenter' # 注释插件
+
+## 常用插件用法
+### Plugin 'scrooloose/nerdcommenter'  注释插件
+```
+<leader>cc   # 注释当前行或选择行   类似效果 <leader>cn  <leader>cs <leader>cy
+<leader>cu   # 解除注释
+<leader>c<space>  # 注释非注释切换  类似效果 <leader>ci
+```
+
 ##  vim常用配置
 > 文件位置~/.vimrc
 ```
