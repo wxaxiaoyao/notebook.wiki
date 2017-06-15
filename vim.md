@@ -40,5 +40,10 @@ filetype plugin indent on    " reqiored
 ##  vim常用配置
 [个人vim配置文件](https://github.com/wxaxiaoyao/notebook/blob/master/vim/vimrc)
 
+## vim 配置目录
+- /etc/vim
+- /usr/share/vim   `# /usr/share/vim/vim74/filetype.vim 文件类型脚本`
+- $HOME/.vim 
+
 ## TODO
 - 字典补全
