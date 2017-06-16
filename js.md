@@ -2,7 +2,7 @@
 > 获取相应头 response.header()
 
 ## dom 事件关联angular
->angular.element(this).scope().funcname()
+>onclick='angular.element(this).scope().funcname()'
 
 ## 定时器
 ```
