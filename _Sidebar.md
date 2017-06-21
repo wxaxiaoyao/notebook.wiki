@@ -1,5 +1,6 @@
 - [编程](编程)
   - [js](js)
+    - [类](类)
   - [lua](lua)
 - [linux](linux)
   - [ubuntu](ubuntu)
