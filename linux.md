@@ -55,6 +55,8 @@ deb-src http://mirrors.aliyun.com/ubuntu/ trusty-backports main restricted unive
 > 密码登录: PasswordAuthentication yes  
 > service ssh restart  
 
+3. 格式化输出日期
+> date +%Y-%m-%d_%H:%M:%S
 
 资源地址
 - [linux命令](http://man.linuxde.net)
