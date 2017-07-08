@@ -47,3 +47,6 @@ filetype plugin indent on    " reqiored
 
 ## TODO
 - 字典补全
+
+## 参考
+https://github.com/ruanyl/bigvim
