@@ -50,4 +50,4 @@ filetype plugin indent on    " reqiored
 
 ## 参考
 https://github.com/ruanyl/bigvim  
-https://github.com/ruanyl/bigvim/blob/master/vimrc.bundle
+https://github.com/ruanyl/bigvim/blob/master/vimrc.bundles
