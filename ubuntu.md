@@ -7,5 +7,11 @@
 
 ## apt-get 设置代理
 ```
+# 临时有效
 sudo apt-get -o Acquire::http::proxy="http://www:1234567@192.168.0.200:8282/" install jq
+# 持久生效
+vim /etc/apt/apt.conf 添加如下内容
+Acquire::http::proxy "http://www:1234567@192.168.0.200:8282/";
+Acquire::ftp::proxy "http://www:1234567@192.168.0.200:8282/";
+Acquire::https::proxy "http://www:1234567@192.168.0.200:8282/";
 ```
