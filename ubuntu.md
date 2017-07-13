@@ -5,5 +5,7 @@
 4. sudo apt-get install openssh-server     # 安装ssh 服务程序  
 5. sudo apt-get install vim                # 安装vim
 
-
-
+## apt-get 设置代理
+```
+sudo apt-get -o Acquire::http::proxy="http://www:1234567@192.168.0.200:8282/" install jq
+```
