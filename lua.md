@@ -3,3 +3,8 @@
 string.len(str)               -- 获取字符串的长度
 string.sub(str, start, end)   -- 取子串
 ```
+
+
+
+## nginx-lua 
+[openresty安装](https://openresty.org/cn/linux-packages.html)
