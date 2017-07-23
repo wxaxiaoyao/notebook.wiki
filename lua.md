@@ -8,3 +8,6 @@ string.sub(str, start, end)   -- 取子串
 
 ## nginx-lua 
 [openresty安装](https://openresty.org/cn/linux-packages.html)
+
+## lua包管理器
+[luarocks](https://luarocks.org/)
