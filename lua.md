@@ -14,4 +14,5 @@ string.sub(str, start, end)   -- 取子串
 
 
 ## lua 模块
-[lua-cjson](https://www.kyne.com.au/~mark/software/lua-cjson-manual.html)
+- [lua-cjson](https://www.kyne.com.au/~mark/software/lua-cjson-manual.html)
+- [lualogging](http://neopallium.github.io/lualogging/manual.html)  
