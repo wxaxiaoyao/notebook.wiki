@@ -2,6 +2,7 @@
   - [js](js)
     - [类](类)
   - [lua](lua)
+  - [go](go)
 - [linux](linux)
   - [ubuntu](ubuntu)
   - [git](git)
