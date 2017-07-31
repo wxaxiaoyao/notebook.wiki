@@ -11,5 +11,5 @@
   - [使用技巧](使用技巧)
 - [运维](运维)  
   - [hudson](运维_hudson)
-  - [docker](运维_docket)
+  - [docker](运维_docker)
   - [gitlab](运维_gitlab)
