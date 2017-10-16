@@ -15,3 +15,6 @@ Acquire::http::proxy "http://www:1234567@192.168.0.200:8282/";
 Acquire::ftp::proxy "http://www:1234567@192.168.0.200:8282/";
 Acquire::https::proxy "http://www:1234567@192.168.0.200:8282/";
 ```
+
+## 其它代理
+export http_proxy=http://www:1234567@127.0.0.1:8080
